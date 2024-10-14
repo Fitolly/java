@@ -1,0 +1,76 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "additionalProperties": false,
+  "type": "object",
+  "required": ["gradeBooks"],
+  "properties": {"gradeBooks": {
+    "type": "array",
+    "items": {
+      "additionalProperties": false,
+      "type": "object",
+      "required": [
+        "studentName",
+        "course",
+        "group",
+        "sessions"
+      ],
+      "properties": {
+        "sessions": {
+          "type": "array",
+          "items": {
+            "additionalProperties": false,
+            "type": "object",
+            "required": [
+              "sessionNumber",
+              "records"
+            ],
+            "properties": {
+              "sessionNumber": {
+                "maximum": 9,
+                "type": "integer",
+                "minimum": 1
+              },
+              "records": {
+                "type": "array",
+                "items": {
+                  "additionalProperties": false,
+                  "type": "object",
+                  "required": [
+                    "subjectName",
+                    "grade",
+                    "isExam"
+                  ],
+                  "properties": {
+                    "grade": {
+                      "maximum": 10,
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "isExam": {"type": "boolean"},
+                    "subjectName": {
+                      "minLength": 1,
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "studentName": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "course": {
+          "maximum": 6,
+          "type": "integer",
+          "minimum": 1
+        },
+        "group": {
+          "minLength": 1,
+          "type": "string"
+        }
+      }
+    }
+  }}
+}

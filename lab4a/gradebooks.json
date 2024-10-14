@@ -1,0 +1,47 @@
+{"gradeBooks": [
+  {
+    "sessions": [{
+      "sessionNumber": 1,
+      "records": [
+        {
+          "grade": 9,
+          "isExam": true,
+          "subjectName": "Mathematics"
+        },
+        {
+          "grade": 10,
+          "isExam": true,
+          "subjectName": "Physics"
+        },
+        {
+          "grade": 1,
+          "isExam": false,
+          "subjectName": "Philosophy"
+        }
+      ]
+    }],
+    "studentName": "Ivanov Mihail Ivanovich",
+    "course": 2,
+    "group": "CS-201"
+  },
+  {
+    "sessions": [{
+      "sessionNumber": 1,
+      "records": [
+        {
+          "grade": 5,
+          "isExam": true,
+          "subjectName": "Mathematics"
+        },
+        {
+          "grade": 0,
+          "isExam": false,
+          "subjectName": "Physics"
+        }
+      ]
+    }],
+    "studentName": "Petrov Sergey Petrovich",
+    "course": 2,
+    "group": "CS-201"
+  }
+]}
